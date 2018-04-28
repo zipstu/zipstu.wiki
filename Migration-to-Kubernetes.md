@@ -14,7 +14,7 @@ todo: to tear down and re-do following steps, with better notes
 - kubectl is the command line tool to deploy and manage kubernetes applications
 - lot's of helpful commands here: https://kubernetes.io/docs/tasks/run-application/run-stateless-application-deployment/
 
-### useful commands
+### useful kubectl commands
 View contexts and clusters associated available for kubectl to interact with
 ```
 kubectl config view
