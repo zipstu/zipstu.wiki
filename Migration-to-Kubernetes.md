@@ -14,6 +14,37 @@ todo: to tear down and re-do following steps, with better notes
 - kubectl is the command line tool to deploy and manage kubernetes applications
 - lot's of helpful commands here: https://kubernetes.io/docs/tasks/run-application/run-stateless-application-deployment/
 
+### useful commands
+View contexts and clusters associated available for kubectl to interact with
+```
+kubectl config view
+```
+
+Change kubectl contexts
+```
+kubectl config use-context app.jeremysandor.com
+kubectl config use-context minikube
+```
+
+## minikube
+Useful for local development
+Docs: https://kubernetes.io/docs/getting-started-guides/minikube/
+
+Start minikube
+```
+minkube start
+```
+
+View dashboard
+```
+minikube dashboard
+```
+
+Stop minikube
+```
+minikube stop
+```
+
 ## amazon rds
 - i had postgres running. decided to offload this work to amazon rds
 
