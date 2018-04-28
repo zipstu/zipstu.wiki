@@ -142,9 +142,14 @@ kubectl get services
 kubectl apply -f ui-deployment.yaml
 ```
 
-- expose a deployment
+- expose a deployment (AWS)
 ```
 kubectl expose deployment hello-world --type=LoadBalancer --name=my-service
+```
+- expose a deployment (minikube)
+```
+kubectl expose deployment nginx --target-port=80 --type=LoadBalancer
+minikube service nginx --url
 ```
 
 - 
